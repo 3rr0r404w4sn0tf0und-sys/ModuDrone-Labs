@@ -36,18 +36,15 @@ This is a long-term **4-year project** focused on absolute engineering transpare
 
 * **Phase 2: Funding** ------------------------------------------------------------------------- 🟢 *[CURRENT PHASE]*
   * Grant proposals and applications
-* **Phase 3: R&D Prototyping & Design** -------------------------------------------------------- 🟡 
-  * Wind Tunnel Testing
-  * AIRsim testing
-* **Phase 4: Flight Integration & Testing** ---------------------------------------------------- 🔴
+* **Phase 3: Flight Integration & Testing** ---------------------------------------------------- 🟡
   * 3d print the frame and build it.
   * Core autopilot parameter tuning and testing sensory loop feedback (LiDAR / Gimbal).
-* **Phase 5: Part 47, 44807, manual, and legal draft - Funding Period 2** ---------------------- 🔴
+* **Phase 4: Part 47, 44807, manual, and legal draft - Funding Period 2** ---------------------- 🔴
   * Hire a lawyer to write legal contracts and forms to acquire the Part 47 heavy lift exemption.
   * Write the User Manual
   * Make 44807 template
   * RTL testing and Failsafe Testing.
-* **Phase 6: Open Commercialization** ---------------------------------------------------------- 🔴
+* **Phase 5: Open Commercialization** ---------------------------------------------------------- 🔴
   * Launching open-source kit architectures for independent distribution.
 
 ---

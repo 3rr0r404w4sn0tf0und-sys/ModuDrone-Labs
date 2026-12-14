@@ -3,8 +3,8 @@
 An open-source, heavy-lift agricultural octocopter designed to challenge closed, proprietary drone ecosystems. ModuDrone Labs v1 is a student-led, 4-year engineering initiative focused on building a modular, repairable, and high-performance industrial flight platform using off-the-shelf hardware and custom fabrication.
 
 ## 🚀 Quick Links
-* **CAD**  :  [Onshape CAD](https://cad.onshape.com/documents/e87d46874a385fbec040f01c/w/3f5500552e76a844099c1e4a/e/fdc0c3d3f0b3d21b94bce90c)
-* **ODOO** :  [https://modudrone-labs.odoo.com/](https://modudrone-labs.odoo.com/) 
+* **Cad**  :  [Onshape CAD](https://cad.onshape.com/documents/e87d46874a385fbec040f01c/w/3f5500552e76a844099c1e4a/e/fdc0c3d3f0b3d21b94bce90c)
+* **Website(hosted by odoo)** :  [https://modudrone-labs.odoo.com/](https://modudrone-labs.odoo.com/) 
 ---
 
 ## 📐 Platform Specifications
@@ -14,7 +14,7 @@ An open-source, heavy-lift agricultural octocopter designed to challenge closed,
 * **Communications Protocol**: Integrated DroneCAN architecture for robust electronic reliability
 * **Primary Flight Controller**: Pixhawk 6x with triple redundancy and mroe ports for expansion
 * **Companion Intelligence**: Jetson Orin Nano Developer Kit for localized AI perception and processing
-* **Sensor Payload**: YDLIDAR G4, TFmini-Plus altimeter, and SIYI ZR30 Gimbal Camera
+* **Sensor Payload**: LightWare SF45/B LiDAR, TFmini-Plus altimeter, and SIYI ZR30 Gimbal Camera
 * **RTK GPS**: H-RTK mosaic-H (Dual Antenna Heading)
 * **Power Plant**: 2 Foxtech 12S 36000mAh Batterys running through a MAUCH PDB
 
